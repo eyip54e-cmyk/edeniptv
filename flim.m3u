@@ -22,14 +22,8 @@ http://127.0.0.1:6878/ace/manifest.m3u8?id=9ae2993008d4b54d783a8bd8af35a99a7a4b0
 http://127.0.0.1:6878/ace/manifest.m3u8?id=a75529b440194d667d8c94d1133a920faebad8e5
 http://127.0.0.1:6878/ace/manifest.m3u8?id=ba95d17dc4f2c6710a5f42837f0fbbc023f710d2
 http://127.0.0.1:6878/ace/manifest.m3u8?id=e2318b9e98ed6b6319af6740b0b4bb7ce1e138c4
-https://stream41.radyotelekom.com.tr/stream/m3u8/7e42bb9e048c1417fb9078eaf624d688/7e42bb9e048c1417fb9078eaf624d688.m3u8
-http://162.212.179.32/akamaissh101/ssh101/siriustvhd/chunks.m3u8
-http://162.212.179.32/akamaissh101/ssh101/ymdanstv/chunks.m3u8
-http://162.212.179.32/akamaissh101/ssh101/ysmtvmedya/chunks.m3u8
-http://208.79.153.42/akamaissh101/ssh101/ysmtvmedya/chunks.m3u8
-http://c3921155.edmonst.net/iptv/AVNFCNQBEC9VQU/6811/index.m3u8
-http://maxmedya.duckdns.org/akamaissh101/ssh101/maxpremier/playlist.m3u8
-http://maxmedya.duckdns.org/akamaissh101/ssh101/maxyerli/playlist.m3u8
+http://127.0.0.1:6878/ace/getstream?infohash=cd243637855e2c5b2ce926f86032dfc430c79ebb&pid=247
+http://127.0.0.1:6878/ace/getstream?infohash=422ed4a53bcd8fb7d20d16f4c43bd75aebd1e445&pid=554
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=210463&extension=ts&play_token=H63cTrLCxx
 http://streamsat.siriushdtv-onlineclap.workers.dev/live.m3u8
 http://streamsat.siriushdtv-onlineclap.workers.dev/live.ts
@@ -50,5 +44,3 @@ https://raw.githubusercontent.com/Elvin4K/hls_hdtv1_20/refs/heads/main/partgc1.m
 https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/1siriustv.m3u8
 https://saran-live.ercdn.net/fx/index.m3u8
 https://yayin.rizeturk.com:3777/hybrid/play.m3u8
-http://127.0.0.1:6878/ace/getstream?infohash=cd243637855e2c5b2ce926f86032dfc430c79ebb&pid=247
-http://127.0.0.1:6878/ace/getstream?infohash=422ed4a53bcd8fb7d20d16f4c43bd75aebd1e445&pid=554
